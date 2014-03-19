@@ -1,2 +1,2 @@
-**[Index](https://github.com/hivewallet/discussions/wiki)** | [hive-osx Wiki](https://github.com/hivewallet/hive-osx/wiki) | [hive-android Wiki](https://github.com/hivewallet/hive-android/wiki) | [hive-js Wiki](https://github.com/hivewallet/hive-js/wiki)
-|:---|:---|:---|:---
+**[Index](https://github.com/hivewallet/discussions/wiki)** | [hive-osx Wiki](https://github.com/hivewallet/hive-osx/wiki) | [hive-android Wiki](https://github.com/hivewallet/hive-android/wiki)
+|:---|:---|:---
