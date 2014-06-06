@@ -26,4 +26,4 @@ Because your passphrase can open your wallet without any additional security che
 Waggle is a geo-location feature that allows you to listen and broadcast your position of other Hive users in your area.
 
 ### What is a Gravatar?
-[Gravatar](https://en.gravatar.com) stands for Globally Recognised Avatar. Your Gravatar is an image that follows you from site to site appearing beside your name when you do things like comment or post on a blog. Having a Gravatar is a great way of personalising your account and make yourself more recognisable to people who know you.
+[Gravatar](https://en.gravatar.com) stands for _Globally Recognised Avatar_. Your Gravatar is an image that follows you from site to site appearing beside your name when you do things like comment or post on a blog. Having a Gravatar is a great way of personalising your account and make yourself more recognisable to people who know you.
