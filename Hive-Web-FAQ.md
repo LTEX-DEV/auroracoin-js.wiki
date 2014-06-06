@@ -2,6 +2,8 @@
 
 ### Why do I need a passphrase and a pin?
 
+### Why does my address change?
+
 ### How should I store my passphrase?
 
 ### What is Waggle?
