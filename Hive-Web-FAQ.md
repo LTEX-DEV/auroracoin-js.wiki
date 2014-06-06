@@ -1,13 +1,29 @@
 ### What is a passphrase?
 
+Your passphrase is a random combination of 12 words (including spaces in-between), generated from a list of 2048 [insert link to word list here].
+
+For example:
+`word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12`
+
+### Is using a passphrase secure?
+
+Because words from the passphrase list can be repeated and put in any order, this means there are an exponential number of potential passphrases. To give you an idea of how many this is... [insert metaphor here].
+
 ### Why do I need a passphrase and a pin?
+
+**Your passphrase** is the unique key which can open your HD wallet anywhere, on any device. Unless you lose your device or clear its browser cache, you will only have to enter this once. **Your PIN** is an additional layer of security to your wallet. In the same way your desktop is protected by a password, or your phone with a passcode, this stops anyone accessing your wallet.
 
 ### Why does my address change?
 
+Errr... I'm not sure. Ask @weilu.
+
 ### How should I store my passphrase?
+
+Because your passphrase can open your wallet without any additional security checks, it should be stored somewhere no one else has access. Whether it be digitally (using a program such as 1Password), or written and stored in a safe deposit box, you should ensure that it is not accessible by anyone else.
 
 ### What is Waggle?
 
-### What is a Gravatar?
-Gravatar stands for a Globally Recognised Avatar. Your Gravatar is an image that follows you from site to site appearing beside your name when you do things like comment or post on a blog.
+Waggle is a geo-location feature that allows you to listen and broadcast your position of other Hive users in your area.
 
+### What is a Gravatar?
+[Gravatar](https://en.gravatar.com) stands for Globally Recognised Avatar. Your Gravatar is an image that follows you from site to site appearing beside your name when you do things like comment or post on a blog. Having a Gravatar is a great way of personalising your account and make yourself more recognisable to people who know you.
