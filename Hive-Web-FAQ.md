@@ -15,7 +15,7 @@ Because words from the passphrase list can be repeated and put in any order, thi
 
 ### Why does my address change?
 
-Errr... I'm not sure. Ask @weilu.
+Your wallet updates your address whenever it detects an address has been used to receive bitcoins. We made it so to protect your privacy. For example, my salary is paid in bitcoins. If I use the same address for every transaction, anyone who I transact with only needs to inspect my address on blockchain.info to deduce exactly what my salary is.
 
 ### How should I store my passphrase?
 
