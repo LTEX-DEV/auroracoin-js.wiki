@@ -7,11 +7,15 @@ For example:
 
 ### Is using a passphrase secure?
 
-Because words from the passphrase list can be repeated and put in any order, this means there are an exponential number of potential passphrases. To give you an idea of how many this is... [insert metaphor here].
+Because words from the passphrase list can be repeated and put in any order, this means there are an exponential number of potential passphrases. [This post](http://www.reddit.com/r/Bitcoin/comments/27zbwj/thats_a_lot_of_bitcoin_addresses_one_way_to/) on Reddit should help you visualise the astoundingly small probability of ending up with the same passphrase as someone else.
 
 ### Why do I need a passphrase and a pin?
 
 **Your passphrase** is the unique key which can open your HD wallet anywhere, on any device. Unless you lose your device or clear its browser cache, you will only have to enter this once. **Your PIN** is an additional layer of security to your wallet. In the same way your desktop is protected by a password, or your phone with a passcode, this stops anyone accessing your wallet.
+
+### Why does Hive ask me for an existing PIN when I log in to the wallet using the passphrase on a new device?
+
+It's because you set up the wallet somewhere else with a pin. The pin is needed to exchange the long token with the server so that your personal details get synced on the device you currently wants to open your wallet on.
 
 ### Why does my address change?
 
