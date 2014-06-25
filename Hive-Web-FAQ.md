@@ -15,7 +15,7 @@ Because words from the passphrase list can be repeated and put in any order, thi
 
 ### Why does Hive ask me for an existing PIN when I log in to the wallet using the passphrase on a new device?
 
-It's because you set up the wallet somewhere else with a pin. The pin is needed to exchange the long token with the server so that your personal details get synced on the device you currently wants to open your wallet on.
+It's because you set up the wallet somewhere else with a pin. The pin is needed to exchange the long token with the server so that your personal details get synced on the device you currently want to open your wallet on.
 
 ### Why does my address change?
 
