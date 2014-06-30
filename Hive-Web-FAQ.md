@@ -40,7 +40,7 @@ Because your passphrase can open your wallet without any additional security che
 #### How do I backup my wallet?
 All you need to do is to keep your passphrase safe. That's the only backup you need.
 
-Hive web implements [BIP39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki) and [BIP32](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki). BIP39 defines how your passphrase can be translated to your master private key. BIP32 is also known as the Hierarchical Deterministic wallet specification. This specifies how the chain of child keys can be derived in a deterministic manner from the master key. It means that you could use your passphrase to unlock your wallet with any wallet service that implements the same protocol. Theoretically, backups of individual child keys is not necessary.
+Hive web implements [BIP39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki) and [BIP32](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki). BIP39 defines how your passphrase can be translated to your master private key. BIP32 is also known as the Hierarchical Deterministic wallet specification. This specifies how the chain of child keys can be derived in a deterministic manner from the master key. It means that you could use your passphrase to unlock your wallet with any wallet service that implements the same protocol. Theoretically, backups of individual child keys are not necessary.
 
 ## Addresses
 
