@@ -67,6 +67,9 @@ Waggle never displays your exact location on a map to other users. Instead, you 
 #### What happens to my location data?
 It is deleted from the server as soon as you turn Waggle off.
 
+#### What do I do when waggle search fails?
+It says "We couldn't connect you to Waggle, please check your internet connection". To use waggle, you need to give your browser permission to access your current location data. To do that on an iPhone, go to Settings > Privacy > Location Services (Make sure it's turned on) > Safari (Make sure it's turned on as well)
+
 ## Glossary
 
 #### What is a Gravatar?
