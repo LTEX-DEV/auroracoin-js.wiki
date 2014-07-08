@@ -71,7 +71,25 @@ It is deleted from the server as soon as you turn Waggle off.
 
 Once you have confirmed that you are connected to the internet, check if your browser has permission to access your current location data.
 
-##### Instructions
+_For Apple devices:_
+Go to **Settings** > **General** > **Location Services**.
+Make sure **Location Services** is switched to On.
+
+_For Android devices:_
+Go to **Menu** > **Settings** > **Location & security**.
+Make sure **Use wireless networks** is checked.
+
+If location services _are_ switched on, but you still cannot connect - then you may need to clear your location settings.
+
+_For Safari (iOS):_
+From your Home screen, go to **Settings** > **General** > **Reset**.
+Tap **Reset Location Warnings**. This will reset your location warnings for all sites and applications.
+
+_For Browser (Android):_
+Go to **Menu** > **More** > **Settings**.
+In Settings, go to **Website settings** > **Hive Web** > **Clear location settings**
+
+##### Further Instructions
 - Safari: http://support.apple.com/kb/ht4239
 - Safari iOS (7): http://support.apple.com/kb/ht5594
 - Chrome: https://support.google.com/chrome/answer/142065?hl=en
