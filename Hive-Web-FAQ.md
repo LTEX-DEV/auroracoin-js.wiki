@@ -48,7 +48,10 @@ Hive web implements [BIP39](https://github.com/bitcoin/bips/blob/master/bip-0039
 Your wallet updates your address whenever it detects an address has been used to receive funds. We made it so to protect your privacy. For example, my salary is paid in Bitcoins. If I use the same address for every transaction, anyone who I transact with only needs to inspect my address on the blockchain to deduce exactly what my salary is.
 
 #### How do I generate a new address?
-You don't. Your wallet does this for you when it detects that an address has been used to receive funds. 
+You don't. Your wallet does this for you when it detects that an address has been used to receive funds.
+
+#### What happens to my old addresses?
+All of your previous wallet addresses are still monitored by Hive Web and any funds they receive will contribute to your total balance.
 
 ## Waggle
 
