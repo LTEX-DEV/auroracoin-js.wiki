@@ -53,6 +53,9 @@ You don't. Your wallet does this for you when it detects that an address has bee
 #### What happens to my old addresses?
 All of your previous wallet addresses are still monitored by Hive Web and any funds they receive will contribute to your total balance.
 
+#### Can I still use my old addresses?
+You may use the old addresses but address reuse is not considered safe for your privacy.
+
 ## Waggle
 
 #### What is Waggle?
@@ -96,6 +99,21 @@ In Settings, go to `Website settings > Hive Web > Clear location settings`
 - Safari: http://support.apple.com/kb/ht4239
 - Safari iOS (7): http://support.apple.com/kb/ht5594
 - Chrome: https://support.google.com/chrome/answer/142065?hl=en
+
+### Transaction fee
+
+#### How much is transaction fee?
+Transaction fees for Hive Web and iOS depends on the transaction size similar to Bitcoin-qt. Usually it will cost .0001 BTC if it will be under 1KB size transaction. We are still having a discussion on allowing users to set the fee :  https://github.com/hivewallet/hive-osx/issues/148
+
+### Others
+
+#### Will I still be able to get my coins if Hive shuts down?
+YES. You will definitely be able to get your funds out if ever Hive closes (we hope our compay won't go down though). If you need a detailed discussion about it, check these links:
+
+http://www.reddit.com/r/Bitcoin/comments/2d6ax6/is_the_restore_keychainbackup_generated_by_hive/
+https://bitcoin.stackexchange.com/questions/29964/what-happens-if-hive-web-shuts-down
+
+The first comment on the first link has the best and clear explanation about it. You may also view our team mate's response on the second link.
 
 ## Glossary
 
