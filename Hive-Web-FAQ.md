@@ -42,6 +42,14 @@ All you need to do is to keep your passphrase safe. That's the only backup you n
 
 Hive web implements [BIP39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki) and [BIP32](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki). BIP39 defines how your passphrase can be translated to your master private key. BIP32 is also known as the Hierarchical Deterministic wallet specification. This specifies how the chain of child keys can be derived in a deterministic manner from the master key. It means that you could use your passphrase to unlock your wallet with any wallet service that implements the same protocol. Theoretically, backups of individual child keys are not necessary.
 
+#### How can I export the private key(s) of my wallet?
+
+Hive Web, Hive iOS and Hive Android do not provide a direct way of displaying or exporting the private key associated with one of your Bitcoin addresses. However, all your keys are derived from your BIP39 passphrase, which means you can use any wallet that supports this standard. We believe that the upcoming Multibit HD wallet will be able to read your passphrase and provide individual private key export.
+
+Hive Android Legacy also does not support private key export. In theory you can try to extract keys from the backup file, which is an OpenSSL-encrypted protocol buffers file, but this is definitely advanced tinkering - see [this README](https://github.com/schildbach/bitcoin-wallet/blob/master/wallet/README.recover) for hints.
+
+Hive Mac supports private key export starting with version 1.4.1 by accessing Wallet > Export Private Key… from the top menu.
+
 ## Addresses
 
 #### Why does my address change?
