@@ -116,7 +116,7 @@ Transaction fees for Hive Web and iOS depends on the transaction size similar to
 ### Others
 
 #### Will I still be able to get my coins if Hive shuts down?
-YES. You will definitely be able to get your funds out if ever Hive closes (we hope our compay won't go down though). If you need a detailed discussion about it, check these links:
+YES. You will definitely be able to get your funds out if ever Hive closes (we hope our company won't go down though). If you need a detailed discussion about it, check these links:
 
 http://www.reddit.com/r/Bitcoin/comments/2d6ax6/is_the_restore_keychainbackup_generated_by_hive/
 https://bitcoin.stackexchange.com/questions/29964/what-happens-if-hive-web-shuts-down
